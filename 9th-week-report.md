@@ -10,22 +10,39 @@ Z časového plánu v dokumentácii:
 `- ešte neimplementované`
 
 `+ základný setup - vytvorenie projektu, databázy.. `
+
 `+ vytvorenie kostry stránky, navigácia `
+
 `+ používatelia - prihlasovanie, odhlasovanie + redux (miesto redux pouzivam useContext hook) `
+
 `/ používatelia - profil (generovanie galérie, zoznam zbierok, zoznam followovaných používateľov) `
+
 `+ používatelia - profil edit `
+
 `- používatelia - možnosť dať follow `
+
 `+ zbierky - tvorba & edit `
+
 `+ návody - tvorba a edit (name, popis, tagy, hotové výtvory, strihy, obtiažnosť, zaradenie do zbierok) `
+
 `/ návody - like, comment (písanie, odpovedanie), copy `
+
 `/ návody - share, print, export `
+
 `/ návody - filter a výpis `
+
 `- používatelia - prezeranie notifikácií `
+
 `- posielanie notifikácií na stránke `
+
 `- posielanie notifikácií na mail `
+
 `- používatelia - nastavenie notifikácií `
+
 `- správa pre administrátorov `
+
 `- prezeranie zoznamu používateľov `
+
 `- editácia používateľov administrátorom `
 
 ## Koľko hodín čistého času ste venovali projektu doteraz?
